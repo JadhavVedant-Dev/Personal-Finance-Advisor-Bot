@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">Financial Telemetry & Analytics</h2>
+            <p class="text-muted mb-0">Overview of income, expenses, budgets, and savings</p>
+        </div>
+        <div>
+            <a href="{{ url_for('main.income') }}" class="btn btn-outline-success me-2">+ Record Income</a>
+            <a href="{{ url_for('main.expenses') }}" class="btn btn-outline-danger me-2">+ Log Expense</a>
+            <a href="{{ url_for('main.advisor') }}" class="btn btn-primary">🤖 Ask Gemini Advisor</a>
+        </div>
+    </div>
+
+    <!-- 6 Summary Cards -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Total Income</span>
+                <h4 class="text-success fw-bold font-monospace mt-2">{{ current_user.currency }}{{ "{:,.2f}".format(total_income) }}</h4>
+            </div>
+        </div>
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Total Expenses</span>
+                <h4 class="text-danger fw-bold font-monospace mt-2">{{ current_user.currency }}{{ "{:,.2f}".format(total_expenses) }}</h4>
+            </div>
+        </div>
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Remaining Balance</span>
+                <h4 class="text-info fw-bold font-monospace mt-2">{{ current_user.currency }}{{ "{:,.2f}".format(remaining_balance) }}</h4>
+            </div>
+        </div>
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Total Savings</span>
+                <h4 class="text-warning fw-bold font-monospace mt-2">{{ current_user.currency }}{{ "{:,.2f}".format(total_savings) }}</h4>
+            </div>
+        </div>
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Monthly Budget</span>
+                <h4 class="text-primary fw-bold font-monospace mt-2">{{ current_user.currency }}{{ "{:,.2f}".format(monthly_budget) }}</h4>
+            </div>
+        </div>
+        <div class="col-md-2 col-sm-4">
+            <div class="card bg-dark border-secondary h-100 p-3">
+                <span class="text-muted small">Savings Percentage</span>
+                <h4 class="text-light fw-bold font-monospace mt-2">{{ savings_percentage }}%</h4>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts & Visualizations -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-8">
+            <div class="card bg-dark border-secondary p-4">
+                <h5 class="fw-bold mb-3">Cash Inflow vs Outflow Overview</h5>
+                <canvas id="incomeExpenseChart" height="120"></canvas>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-dark border-secondary p-4">
+                <h5 class="fw-bold mb-3">Expense Category Breakdown</h5>
+                <canvas id="categoryPieChart" height="240"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Transactions Table -->
+    <div class="card bg-dark border-secondary p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 class="fw-bold mb-0">Recent Inflow & Outflow Transactions</h5>
+            <a href="{{ url_for('main.reports') }}" class="btn btn-sm btn-outline-secondary">View Full Report</a>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-dark table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Category / Source</th>
+                        <th>Description</th>
+                        <th class="text-end">Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for inc in recent_incomes %}
+                    <tr>
+                        <td>{{ inc.date }}</td>
+                        <td><span class="badge bg-success">Income</span></td>
+                        <td>{{ inc.source }}</td>
+                        <td>{{ inc.description or '-' }}</td>
+                        <td class="text-end text-success font-monospace">+{{ current_user.currency }}{{ "{:,.2f}".format(inc.amount) }}</td>
+                    </tr>
+                    {% endfor %}
+                    {% for exp in recent_expenses %}
+                    <tr>
+                        <td>{{ exp.date }}</td>
+                        <td><span class="badge bg-danger">Expense</span></td>
+                        <td>{{ exp.category }}</td>
+                        <td>{{ exp.description or '-' }}</td>
+                        <td class="text-end text-danger font-monospace">-{{ current_user.currency }}{{ "{:,.2f}".format(exp.amount) }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,302 @@
+{
+  "users": [
+    {
+      "id": "user_demo_1",
+      "name": "Alex Vance",
+      "email": "alex@finance.io",
+      "passwordHash": "566fafb506bf7e21b48f9a6aff24005e650cf151a0bbbb7b44fab498959ab2e0",
+      "currency": "$",
+      "monthlySavingsTarget": 1200,
+      "monthlyBudgetLimit": 4000,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "incomes": [
+    {
+      "id": "inc_1",
+      "userId": "user_demo_1",
+      "amount": 5200,
+      "source": "Salary",
+      "date": "2026-09-01",
+      "description": "Principal Software Tech Lead monthly salary",
+      "createdAt": "2026-09-01T09:00:00.000Z"
+    },
+    {
+      "id": "inc_2",
+      "userId": "user_demo_1",
+      "amount": 650,
+      "source": "Freelance",
+      "date": "2026-09-12",
+      "description": "UI/UX Design consulting for Fintech MVP",
+      "createdAt": "2026-09-12T14:30:00.000Z"
+    },
+    {
+      "id": "inc_3",
+      "userId": "user_demo_1",
+      "amount": 180,
+      "source": "Investments",
+      "date": "2026-09-18",
+      "description": "Dividend payout from Index Fund portfolio",
+      "createdAt": "2026-09-18T10:00:00.000Z"
+    },
+    {
+      "id": "inc_4",
+      "userId": "user_demo_1",
+      "amount": 5200,
+      "source": "Salary",
+      "date": "2026-08-01",
+      "description": "Principal Software Tech Lead monthly salary",
+      "createdAt": "2026-08-01T09:00:00.000Z"
+    },
+    {
+      "id": "inc_5",
+      "userId": "user_demo_1",
+      "amount": 400,
+      "source": "Freelance",
+      "date": "2026-08-15",
+      "description": "System architecture review",
+      "createdAt": "2026-08-15T11:00:00.000Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_1",
+      "userId": "user_demo_1",
+      "amount": 1450,
+      "category": "Housing",
+      "date": "2026-09-02",
+      "paymentMethod": "Bank Transfer",
+      "description": "Monthly apartment rent & building maintenance",
+      "createdAt": "2026-09-02T10:00:00.000Z"
+    },
+    {
+      "id": "exp_2",
+      "userId": "user_demo_1",
+      "amount": 480,
+      "category": "Food",
+      "date": "2026-09-05",
+      "paymentMethod": "Credit Card",
+      "description": "Whole Foods organic grocery restocking",
+      "createdAt": "2026-09-05T15:20:00.000Z"
+    },
+    {
+      "id": "exp_3",
+      "userId": "user_demo_1",
+      "amount": 140,
+      "category": "Transportation",
+      "date": "2026-09-08",
+      "paymentMethod": "Debit Card",
+      "description": "EV charging and metro transit card reload",
+      "createdAt": "2026-09-08T18:00:00.000Z"
+    },
+    {
+      "id": "exp_4",
+      "userId": "user_demo_1",
+      "amount": 210,
+      "category": "Bills",
+      "date": "2026-09-10",
+      "paymentMethod": "Bank Transfer",
+      "description": "High-speed fiber internet and electric utility",
+      "createdAt": "2026-09-10T12:00:00.000Z"
+    },
+    {
+      "id": "exp_5",
+      "userId": "user_demo_1",
+      "amount": 320,
+      "category": "Food",
+      "date": "2026-09-14",
+      "paymentMethod": "Credit Card",
+      "description": "Team dinner & dining out over weekend",
+      "createdAt": "2026-09-14T21:00:00.000Z"
+    },
+    {
+      "id": "exp_6",
+      "userId": "user_demo_1",
+      "amount": 185,
+      "category": "Healthcare",
+      "date": "2026-09-16",
+      "paymentMethod": "Credit Card",
+      "description": "Dental cleaning checkup & vitamins",
+      "createdAt": "2026-09-16T11:30:00.000Z"
+    },
+    {
+      "id": "exp_7",
+      "userId": "user_demo_1",
+      "amount": 240,
+      "category": "Shopping",
+      "date": "2026-09-19",
+      "paymentMethod": "Credit Card",
+      "description": "Ergonomic workspace standing mat & desk lamp",
+      "createdAt": "2026-09-19T16:45:00.000Z"
+    },
+    {
+      "id": "exp_8",
+      "userId": "user_demo_1",
+      "amount": 95,
+      "category": "Entertainment",
+      "date": "2026-09-21",
+      "paymentMethod": "Debit Card",
+      "description": "Streaming subscriptions (Spotify, Netflix, Claude)",
+      "createdAt": "2026-09-21T08:00:00.000Z"
+    },
+    {
+      "id": "exp_9",
+      "userId": "user_demo_1",
+      "amount": 150,
+      "category": "Education",
+      "date": "2026-09-24",
+      "paymentMethod": "Credit Card",
+      "description": "Cloud architecture certification materials",
+      "createdAt": "2026-09-24T19:00:00.000Z"
+    },
+    {
+      "id": "exp_10",
+      "userId": "user_demo_1",
+      "amount": 1450,
+      "category": "Housing",
+      "date": "2026-08-02",
+      "paymentMethod": "Bank Transfer",
+      "description": "August Apartment rent",
+      "createdAt": "2026-08-02T10:00:00.000Z"
+    },
+    {
+      "id": "exp_11",
+      "userId": "user_demo_1",
+      "amount": 720,
+      "category": "Food",
+      "date": "2026-08-14",
+      "paymentMethod": "Credit Card",
+      "description": "August Groceries and dining",
+      "createdAt": "2026-08-14T12:00:00.000Z"
+    },
+    {
+      "id": "exp_12",
+      "userId": "user_demo_1",
+      "amount": 450,
+      "category": "Travel",
+      "date": "2026-08-20",
+      "paymentMethod": "Credit Card",
+      "description": "Weekend coastal getaway train & stay",
+      "createdAt": "2026-08-20T17:00:00.000Z"
+    }
+  ],
+  "customCategories": [],
+  "budgets": [
+    {
+      "id": "bgt_1",
+      "userId": "user_demo_1",
+      "category": "Housing",
+      "allocatedAmount": 1500,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_2",
+      "userId": "user_demo_1",
+      "category": "Food",
+      "allocatedAmount": 900,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_3",
+      "userId": "user_demo_1",
+      "category": "Transportation",
+      "allocatedAmount": 250,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_4",
+      "userId": "user_demo_1",
+      "category": "Bills",
+      "allocatedAmount": 260,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_5",
+      "userId": "user_demo_1",
+      "category": "Entertainment",
+      "allocatedAmount": 150,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_6",
+      "userId": "user_demo_1",
+      "category": "Shopping",
+      "allocatedAmount": 300,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_7",
+      "userId": "user_demo_1",
+      "category": "Healthcare",
+      "allocatedAmount": 250,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "bgt_8",
+      "userId": "user_demo_1",
+      "category": "Education",
+      "allocatedAmount": 200,
+      "month": "2026-09",
+      "createdAt": "2026-09-01T00:00:00.000Z"
+    }
+  ],
+  "savingsGoals": [
+    {
+      "id": "goal_1",
+      "userId": "user_demo_1",
+      "name": "Emergency Fund (6 Months)",
+      "targetAmount": 15000,
+      "currentAmount": 11250,
+      "targetDate": "2026-12-31",
+      "category": "Safety Net",
+      "createdAt": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "goal_2",
+      "userId": "user_demo_1",
+      "name": "MacBook Pro M-Series Workstation",
+      "targetAmount": 3200,
+      "currentAmount": 2600,
+      "targetDate": "2026-11-15",
+      "category": "Gadgets",
+      "createdAt": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "id": "goal_3",
+      "userId": "user_demo_1",
+      "name": "Japan Autumn Journey",
+      "targetAmount": 4500,
+      "currentAmount": 2100,
+      "targetDate": "2027-04-20",
+      "category": "Travel",
+      "createdAt": "2026-05-01T00:00:00.000Z"
+    }
+  ],
+  "savingsContributions": [
+    {
+      "id": "contrib_1",
+      "goalId": "goal_1",
+      "userId": "user_demo_1",
+      "amount": 750,
+      "date": "2026-09-05",
+      "note": "Monthly emergency fund contribution",
+      "createdAt": "2026-09-05T12:00:00.000Z"
+    },
+    {
+      "id": "contrib_2",
+      "goalId": "goal_2",
+      "userId": "user_demo_1",
+      "amount": 400,
+      "date": "2026-09-12",
+      "note": "Freelance bonus allocated to laptop",
+      "createdAt": "2026-09-12T15:00:00.000Z"
+    }
+  ]
+}

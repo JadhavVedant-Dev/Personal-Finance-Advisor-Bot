@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container-fluid">
+    <div class="mb-4">
+        <h2 class="fw-bold">AI Financial Advisor (Google Gemini)</h2>
+        <p class="text-muted">Interactive conversational assistant and automated financial evaluation</p>
+    </div>
+
+    <div class="card bg-dark border-secondary p-4 mb-4 shadow">
+        <h5 class="fw-bold mb-3">Ask Gemini About Your Finances</h5>
+        <form method="POST">
+            <div class="input-group">
+                <input type="text" name="question" class="form-control bg-secondary text-light border-0" placeholder="e.g., Where am I spending the most? Suggest a budget based on my income...">
+                <button type="submit" class="btn btn-primary px-4 fw-bold">Consult Gemini</button>
+            </div>
+        </form>
+
+        {% if ai_reply %}
+        <div class="mt-4 p-4 rounded bg-secondary bg-opacity-25 border border-primary border-opacity-25">
+            <h6 class="text-primary fw-bold mb-2">Gemini Advisor Response:</h6>
+            <div class="text-light" style="white-space: pre-line;">{{ ai_reply }}</div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

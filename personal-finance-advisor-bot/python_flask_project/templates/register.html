@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center pt-5">
+    <div class="col-md-5">
+        <div class="card bg-dark border-secondary p-4 shadow-lg">
+            <h3 class="fw-bold text-center mb-4">Create Account</h3>
+            <form method="POST">
+                {{ form.hidden_tag() }}
+                <div class="mb-3">
+                    {{ form.full_name.label(class="form-label text-muted small") }}
+                    {{ form.full_name(class="form-control bg-secondary text-light border-0") }}
+                </div>
+                <div class="mb-3">
+                    {{ form.email.label(class="form-label text-muted small") }}
+                    {{ form.email(class="form-control bg-secondary text-light border-0") }}
+                </div>
+                <div class="mb-3">
+                    {{ form.password.label(class="form-label text-muted small") }}
+                    {{ form.password(class="form-control bg-secondary text-light border-0") }}
+                </div>
+                <div class="mb-3">
+                    {{ form.confirm_password.label(class="form-label text-muted small") }}
+                    {{ form.confirm_password(class="form-control bg-secondary text-light border-0") }}
+                </div>
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Register Account</button>
+            </form>
+            <div class="text-center mt-3">
+                <span class="text-muted small">Already registered? </span>
+                <a href="{{ url_for('main.login') }}" class="text-primary text-decoration-none small">Sign in</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
